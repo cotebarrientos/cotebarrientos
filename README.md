@@ -1,15 +1,10 @@
 # Hi there, I'm Maria <img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/hello_world.gif?raw=true" alt="greetings" width="40px" height="40px">
 
-I'm a **Junior Full Stack Web Developer** with a strong focus on *Frontend Development* and *web design*. I'm a very curious person, who loves a challenge and always wants to learn new skills, and that's one of the reasons why I decided to switch from cosmetics and design into the IT area *(I was previously a beautician/dressmaker)*.
+I'm a creative **Web Developer & Designer** passionate about building functional, visually appealing and user-friendly digital experiences.
 
+My main focus is **WordPress development**, including custom themes, PHP, HTML, CSS and JavaScript. I also enjoy working with UX/UI, SEO and frontend development, combining technical skills with a strong eye for design.
 
-## 🙎 About me
-
-- I'm Chilean <img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/Chile_flag.png?raw=true" alt="Chile"  width="20px">
-- My favorite programming area is **Front-End Development**
-- I like making crafts in my spare time, I also have a YouTube channel about it
-- 🌱 I’m currently learning about *Node JS* and *Woocommerce*
-
+I love turning ideas into meaningful digital solutions, learning new technologies and bringing creative projects to life. ✨
 
 <div align="center">
 <img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/cotebarrientos_hello_world.gif?raw=true" align="center" style="margin:20px;" alt="My custom image"/>
@@ -56,8 +51,8 @@ I'm a **Junior Full Stack Web Developer** with a strong focus on *Frontend Devel
 
 <p align="left" style="margin-top:20px">
 <img  alt="JavaScript" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/javascript.png?raw=true"  width="40px" style="vertical-align:top; margin:4px; padding-left:6px">
-<img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/python.png?raw=true" alt="Python" width="40px" style="vertical-align:top; margin:4px; padding-left:6px">
 <img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/php.png?raw=true" alt="PHP" height="40" style="vertical-align:top; margin:4px; padding-left:6px">
+<img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/python.png?raw=true" alt="Python" width="40px" style="vertical-align:top; margin:4px; padding-left:6px">
 </p>
 
 ### Front-End Development
@@ -84,8 +79,6 @@ I'm a **Junior Full Stack Web Developer** with a strong focus on *Frontend Devel
 <img alt="Wordpress" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/wordpress.png?raw=true"  width="40px" style="vertical-align:top; margin:4px;padding-left:6px">
 <img alt="Woocommerce" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/woo.png?raw=true"  width="40px" style="vertical-align:top; margin:4px;padding-left:6px">
 <img alt="Node" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/node.png?raw=true"  width="40px" style="vertical-align:top; margin:4px;padding-left:6px">
-<img src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/Meteor-logo.png?raw=true" alt="Meteor" width="45px"  style="vertical-align:top; margin:4px;padding-left:6px">
-</p>
 
 ### Database
 
@@ -135,5 +128,5 @@ I'm a **Junior Full Stack Web Developer** with a strong focus on *Frontend Devel
 
 <p align="left" style="margin-top:20px">
 <a href='https://www.linkedin.com/in/mjbarrientosv/' target='_blank'><img alt="cotebarrientos | LinkedIn" width="40px" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/linkedin.png?raw=true" style="vertical-align:top; margin:4px; padding-left:6px"></a>
-<a href='https://cotebarrientos.github.io/my-portfolio/' target='_blank'><img alt="cotebarrientos | Portfolio" width="40px" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/web.png?raw=true" style="vertical-align:top; margin:4px; padding-left:6px"></a>
+<a href='https://mariabarrientoswebdev.com/' target='_blank'><img alt="cotebarrientos | Portfolio" width="40px" src="https://github.com/cotebarrientos/cotebarrientos/blob/main/icons/web.png?raw=true" style="vertical-align:top; margin:4px; padding-left:6px"></a>
 </p>
